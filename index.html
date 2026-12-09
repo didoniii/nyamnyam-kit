@@ -9,8 +9,8 @@
 <!-- 장바구니 및 주문서: 오른쪽에서 열리는 패널 -->
 <dialog class="drawer" id="drawer" aria-labelledby="cart-title"><div class="drawer-head"><h2 id="cart-title">장바구니</h2><button class="iconbtn" id="close-cart" aria-label="장바구니 닫기">닫기 ×</button></div><div class="drawer-content"><div id="cart-list"></div><div class="total">합계 <span id="total">0원</span></div><h3>주문 정보</h3><form id="order-form"><label for="name">주문자 이름</label><input id="name" required maxlength="50" autocomplete="off" placeholder="가상의 이름"><label for="phone">연락처</label><input id="phone" type="tel" required maxlength="30" autocomplete="off" placeholder="010-0000-0000"><p class="notice">연습용 쇼핑몰입니다. 실제 개인정보 대신 가상의 정보를 입력해 주세요. 주문 정보는 데이터베이스에 저장됩니다.</p><label><input type="checkbox" id="consent" required> 주문 정보 저장에 동의합니다.</label><button class="primary" id="submit" type="submit" disabled>주문 접수하기</button></form><p id="message" role="status" aria-live="polite"></p></div></dialog><div class="toast" id="toast" role="status" hidden></div><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
 // 아래 두 줄만 본인의 공개 프로젝트 정보로 변경하세요.
-const SUPABASE_URL = 'https://YOUR-PROJECT.supabase.co';
-const SUPABASE_KEY = 'YOUR-PUBLISHABLE-OR-ANON-KEY';
+const SUPABASE_URL = 'https://cresfzrtubdkhkzumrok.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_0HQ_cQ1lxRRBwuJXrwLkTA_qhq-KybC';
 const $ = id => document.getElementById(id);
 const won = n => n.toLocaleString('ko-KR') + '원';
 const STORAGE = 'nyamnyam-cart-v1';
